@@ -1,0 +1,13 @@
+﻿state,comparison,Macro_RMSE_log10_M
+before,"Offset, P5/P6",0.1202862622898851
+before,"Offset, P6",0.1199149741349156
+before,"Offset, 3 points",0.1203557027287603
+before,"Affine, P5/P6",0.125058862281938
+before,Gain shrunk 50%,0.1174392848652688
+before,"Affine, 3 points",0.115475534539175
+after,"Offset, P5/P6",0.1423953218894163
+after,"Offset, P6",0.1332199085568897
+after,"Offset, 3 points",0.193516237417277
+after,"Affine, P5/P6",0.2172119096310912
+after,Gain shrunk 50%,0.1671505113972592
+after,"Affine, 3 points",0.2565536435139143

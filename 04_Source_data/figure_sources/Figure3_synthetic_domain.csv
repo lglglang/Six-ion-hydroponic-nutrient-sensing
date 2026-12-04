@@ -1,0 +1,7 @@
+split,model,ion,n,RMSE_log10_M,MAE_log10_M,R2,MAPE_pct,bias_log10_M,campaign,protocol,method,budget,subset,RMSE_CI_low,RMSE_CI_high,panel,record,bin_left_log10_M,bin_right_log10_M,count,density_per_decade,split_n,domain,minimum_M,maximum_M,definition,seed,state,sequence,point,reference_logM,pred_base_logM,pred_final_logM,reference_mM,pred_base_mM,pred_final_mM,input_processing,output_calibration,same_as_P5_or_P6_recipe,strategy,standard_count,standards,standard_recipe_overlap
+,,K,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,0.0001,0.04,absolute_mol_per_L,,,,,,,,,,,,,,,,,
+,,NA,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,1e-05,0.012,absolute_mol_per_L,,,,,,,,,,,,,,,,,
+,,NH4,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,1e-05,0.016,absolute_mol_per_L,,,,,,,,,,,,,,,,,
+,,CA,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,0.0001,0.008,absolute_mol_per_L,,,,,,,,,,,,,,,,,
+,,CL,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,1e-05,0.05,absolute_mol_per_L,,,,,,,,,,,,,,,,,
+,,NO3,,,,,,,,,,,,,,b,normal_domain,,,,,,NORMAL,0.0001,0.035,absolute_mol_per_L,,,,,,,,,,,,,,,,,

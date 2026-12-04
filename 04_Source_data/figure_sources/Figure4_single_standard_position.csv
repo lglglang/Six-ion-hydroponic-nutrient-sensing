@@ -1,0 +1,17 @@
+state,method,standard_count,standards,contains_P7,n_evaluation_recipes,n_ions,Macro_RMSE_log10_M,interpretation,dilution_multiplier
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P0,False,80,6,0.1599733190895962,retrospective_same_S1_to_S8_evaluation_set,0.1
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P1,False,80,6,0.1590124646698922,retrospective_same_S1_to_S8_evaluation_set,0.2
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P2,False,80,6,0.1490137467631893,retrospective_same_S1_to_S8_evaluation_set,0.3
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P3,False,80,6,0.1283786673680942,retrospective_same_S1_to_S8_evaluation_set,0.5
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P4,False,80,6,0.1212750472168349,retrospective_same_S1_to_S8_evaluation_set,0.75
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P5,False,80,6,0.1213663491673496,retrospective_same_S1_to_S8_evaluation_set,1.0
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P6,False,80,6,0.1199149741349156,retrospective_same_S1_to_S8_evaluation_set,1.5
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P7,True,80,6,0.1336272740848821,retrospective_same_S1_to_S8_evaluation_set,2.0
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P0,False,80,6,0.4157825126554444,retrospective_same_S1_to_S8_evaluation_set,0.1
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P1,False,80,6,0.322181655493962,retrospective_same_S1_to_S8_evaluation_set,0.2
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P2,False,80,6,0.2635219393531549,retrospective_same_S1_to_S8_evaluation_set,0.3
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P3,False,80,6,0.2060591685554368,retrospective_same_S1_to_S8_evaluation_set,0.5
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P4,False,80,6,0.1718622212645286,retrospective_same_S1_to_S8_evaluation_set,0.75
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P5,False,80,6,0.1530234296209073,retrospective_same_S1_to_S8_evaluation_set,1.0
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P6,False,80,6,0.1332199085568897,retrospective_same_S1_to_S8_evaluation_set,1.5
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P7,True,80,6,0.3594243515131512,retrospective_same_S1_to_S8_evaluation_set,2.0

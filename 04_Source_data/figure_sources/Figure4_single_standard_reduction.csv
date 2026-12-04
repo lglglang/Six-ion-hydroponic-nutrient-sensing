@@ -1,0 +1,17 @@
+state,method,standard_count,standards,contains_P7,n_evaluation_recipes,n_ions,Macro_RMSE_log10_M,interpretation,dilution_multiplier,uncorrected_Macro_RMSE_log10_M,RMSE_reduction_pct
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P0,False,80,6,0.1599733190895962,retrospective_same_S1_to_S8_evaluation_set,0.1,0.173517194635747,7.80549476643081
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P1,False,80,6,0.1590124646698922,retrospective_same_S1_to_S8_evaluation_set,0.2,0.173517194635747,8.359246469091207
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P2,False,80,6,0.1490137467631893,retrospective_same_S1_to_S8_evaluation_set,0.3,0.173517194635747,14.121625193397202
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P3,False,80,6,0.1283786673680942,retrospective_same_S1_to_S8_evaluation_set,0.5,0.173517194635747,26.01386413744706
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P4,False,80,6,0.1212750472168349,retrospective_same_S1_to_S8_evaluation_set,0.75,0.173517194635747,30.10776397611806
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P5,False,80,6,0.1213663491673496,retrospective_same_S1_to_S8_evaluation_set,1.0,0.173517194635747,30.055145588236464
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P6,False,80,6,0.1199149741349156,retrospective_same_S1_to_S8_evaluation_set,1.5,0.173517194635747,30.89159008901391
+before,GOC mean input offset; frozen PBPM and RF; no output correction,1,P7,True,80,6,0.1336272740848821,retrospective_same_S1_to_S8_evaluation_set,2.0,0.173517194635747,22.989030357828877
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P0,False,80,6,0.4157825126554444,retrospective_same_S1_to_S8_evaluation_set,0.1,0.2927877861234642,-42.008148003863525
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P1,False,80,6,0.322181655493962,retrospective_same_S1_to_S8_evaluation_set,0.2,0.2927877861234642,-10.039308592641527
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P2,False,80,6,0.2635219393531549,retrospective_same_S1_to_S8_evaluation_set,0.3,0.2927877861234642,9.995583203039871
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P3,False,80,6,0.2060591685554368,retrospective_same_S1_to_S8_evaluation_set,0.5,0.2927877861234642,29.62166513717045
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P4,False,80,6,0.1718622212645286,retrospective_same_S1_to_S8_evaluation_set,0.75,0.2927877861234642,41.30143762484105
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P5,False,80,6,0.1530234296209073,retrospective_same_S1_to_S8_evaluation_set,1.0,0.2927877861234642,47.73571956434698
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P6,False,80,6,0.1332199085568897,retrospective_same_S1_to_S8_evaluation_set,1.5,0.2927877861234642,54.49949934021057
+after,GOC mean input offset; frozen PBPM and RF; no output correction,1,P7,True,80,6,0.3594243515131512,retrospective_same_S1_to_S8_evaluation_set,2.0,0.2927877861234642,-22.759339203305217

@@ -1,0 +1,5 @@
+﻿strategy,seed,state,scope,Macro_RMSE_log10_M,Macro_MAE_log10_M,n_per_ion,ions
+GOC_P6,formal,after,all,0.1332199085568897,0.1124425639709984,80,6
+GOC_P6,formal,before,all,0.1199149741349156,0.0840895484611831,80,6
+RF_raw,formal,after,all,0.2927877861234642,0.2523430815527554,80,6
+RF_raw,formal,before,all,0.1735171946357471,0.137626683534395,80,6

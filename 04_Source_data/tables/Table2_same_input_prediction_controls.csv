@@ -1,0 +1,6 @@
+﻿method,mixed_standards,cross_ion_model,quantities_estimated_from_state_standard,Initial_Macro_RMSE_log10_M,Aged_Macro_RMSE_log10_M
+Uncorrected direct PBPM inversion,0,14-pair PBPM,None,0.21404742581557848,0.3648556154976443
+Uncorrected RF,0,14-pair PBPM synthetic RF,None,0.17351719463574708,0.2927877861234642
+Single-ion Nernst + P6 offset,1,"None (Kpot = 0, single-ion slopes)",Six potential offsets,0.12782210210215914,0.15239210527205704
+GOC (P6) + direct PBPM inversion,1,14-pair PBPM (exact 6×6 inverse),Six potential offsets,0.1226951559081514,0.1329030440442399
+GOC (P6) + RF,1,14-pair PBPM synthetic RF,Same six potential offsets,0.11991497413491559,0.13321990855688975
